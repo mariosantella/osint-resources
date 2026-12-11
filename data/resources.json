@@ -1,5 +1,37 @@
 [
   {
+    "slug": "lensoai",
+    "title": "Lenso.AI",
+    "url": "https://lenso.ai/",
+    "tooltip": "An AI-powered reverse image search platform that finds people, places, duplicates, and visually similar images across the web. Supports facial recognition, copyright tracing, and API integration—ideal for investigators, creators, and privacy-conscious users. https://lenso.ai/",
+    "categories": [
+      "IMAGEINT > Reverse Image Search"
+    ],
+    "type": "Platform-SaaS",
+    "pricing": "Freemium",
+    "featured": true,
+    "sponsored": true,
+    "date_added": "2025-12-16",
+    "created_at": "2025-12-16T00:00:00.000000",
+    "featured_bumped_at": "2026-12-11T10:00:15.449596"
+  },
+  {
+    "slug": "wherematch",
+    "title": "WhereMatch",
+    "url": "https://wherematch.com",
+    "tooltip": "Upload a picture and our AI works out where it was taken. No GPS or EXIF data needed. https://wherematch.com",
+    "categories": [
+      "IMAGEINT",
+      "WEB OSINT"
+    ],
+    "type": "Tool",
+    "pricing": "Freemium",
+    "featured": false,
+    "sponsored": false,
+    "date_added": "2026-12-10",
+    "created_at": "2026-12-10T08:47:41.187000"
+  },
+  {
     "slug": "namecheckup",
     "title": "NameCheckup",
     "url": "https://namecheckup.com",
@@ -5723,21 +5755,6 @@
     "sponsored": false,
     "date_added": "2025-12-22",
     "created_at": "2025-12-22T00:00:00.000000"
-  },
-  {
-    "slug": "lensoai",
-    "title": "Lenso.AI",
-    "url": "https://lenso.ai/",
-    "tooltip": "An AI-powered reverse image search platform that finds people, places, duplicates, and visually similar images across the web. Supports facial recognition, copyright tracing, and API integration—ideal for investigators, creators, and privacy-conscious users. https://lenso.ai/",
-    "categories": [
-      "IMAGEINT > Reverse Image Search"
-    ],
-    "type": "Platform-SaaS",
-    "pricing": "Freemium",
-    "featured": true,
-    "sponsored": true,
-    "date_added": "2025-12-16",
-    "created_at": "2025-12-16T00:00:00.000000"
   },
   {
     "slug": "thebigbrother",
