@@ -1,5 +1,20 @@
 [
   {
+    "slug": "tg-user-id",
+    "title": "TG-user-id",
+    "url": "https://tg-user.id",
+    "tooltip": "This free online service converts a Telegram username (without the @ symbol) into its permanent numeric User ID, providing essential identifiers for bot development, analytics, and OSINT investigations. https://tg-user.id",
+    "categories": [
+      "DIGITAL COMMUNICATION INTELLIGENCE > Telegram"
+    ],
+    "type": "Tool",
+    "pricing": "Free",
+    "featured": false,
+    "sponsored": false,
+    "date_added": "2026-12-15",
+    "created_at": "2026-12-15T18:24:38.532000"
+  },
+  {
     "slug": "lensoai",
     "title": "Lenso.AI",
     "url": "https://lenso.ai/",
