@@ -1,5 +1,69 @@
 [
   {
+    "slug": "funstat-telegram-bot",
+    "title": "Funstat Telegram Bot",
+    "url": "https://funstat.in/?start=0108E154BB5274617466",
+    "tooltip": "An analysis tool that collects and displays daily statistics on millions of Telegram groups, channels, users, messages, gifts, reactions, and common terms from public chats. https://funstat.in/?start=0108E154BB5274617466",
+    "categories": [
+      "DIGITAL COMMUNICATION INTELLIGENCE > Telegram",
+      "PUBLIC DATA"
+    ],
+    "type": "Telegram-Bot",
+    "pricing": "Freemium",
+    "featured": false,
+    "sponsored": false,
+    "date_added": "2026-12-21",
+    "created_at": "2026-12-21T07:25:18.982000"
+  },
+  {
+    "slug": "funstat-telelog",
+    "title": "Funstat / Telelog",
+    "url": "https://funstat.in/",
+    "tooltip": "A Telegram analysis tool that gathers statistics on millions of public groups: username change history, user messages, reactions, activity and reputation, searchable by handle or ID. https://funstat.in/",
+    "categories": [
+      "SOCMINT > Telegram"
+    ],
+    "type": "Tool",
+    "pricing": "Free",
+    "featured": false,
+    "sponsored": false,
+    "date_added": "2026-12-18",
+    "created_at": "2026-12-18T15:28:54.390000"
+  },
+  {
+    "slug": "zombidomains-domain-autopsy",
+    "title": "ZombiDomains Domain Autopsy",
+    "url": "https://www.zombidomains.com/domain-autopsy/",
+    "tooltip": "A free tool that inspects a domain past: registration data, Internet Archive captures and old content, flagging spam, ownership changes and re-registered names before you buy. https://www.zombidomains.com/domain-autopsy/",
+    "categories": [
+      "DOMAININT",
+      "WEB OSINT"
+    ],
+    "type": "Tool",
+    "pricing": "Free",
+    "featured": false,
+    "sponsored": false,
+    "date_added": "2026-12-18",
+    "created_at": "2026-12-18T15:28:54.235000"
+  },
+  {
+    "slug": "geolattice",
+    "title": "GeoLattice",
+    "url": "https://geolattice.org",
+    "tooltip": "A decentralized, censorship-resistant map platform on Freenet with peer-to-peer geographic layers, offline vector basemaps and post-quantum EXIF privacy. https://geolattice.org",
+    "categories": [
+      "GEOINT",
+      "Geolocalization",
+      "Map Analysis"
+    ],
+    "type": "Platform-SaaS",
+    "pricing": "Free",
+    "featured": false,
+    "sponsored": false,
+    "date_added": "2026-12-18",
+    "created_at": "2026-12-18T07:21:22.614000"
+  },
+  {
     "slug": "tg-user-id",
     "title": "TG-user-id",
     "url": "https://tg-user.id",
@@ -13,6 +77,21 @@
     "sponsored": false,
     "date_added": "2026-12-15",
     "created_at": "2026-12-15T18:24:38.532000"
+  },
+  {
+    "slug": "teleadda",
+    "title": "TeleAdda",
+    "url": "https://www.teleadda.com",
+    "tooltip": "TeleAdda is a free service that searches and lists Telegram channels, groups, and bots, displaying subscriber totals, recent growth, and average post reach. https://www.teleadda.com",
+    "categories": [
+      "DIGITAL COMMUNICATION INTELLIGENCE > Telegram"
+    ],
+    "type": "Tool",
+    "pricing": "Free",
+    "featured": false,
+    "sponsored": false,
+    "date_added": "2026-12-15",
+    "created_at": "2026-12-15T10:30:15.832000"
   },
   {
     "slug": "lensoai",
@@ -45,6 +124,21 @@
     "sponsored": false,
     "date_added": "2026-12-10",
     "created_at": "2026-12-10T08:47:41.187000"
+  },
+  {
+    "slug": "mapchecking",
+    "title": "MapChecking",
+    "url": "https://www.mapchecking.com",
+    "tooltip": "MapChecking is a tool that lets you delimit an area on a map and estimate the maximum number of people present, helping to fact‑check crowd density for OSINT, cybersecurity, or data analysis. https://www.mapchecking.com",
+    "categories": [
+      "GEOINT"
+    ],
+    "type": "Tool",
+    "pricing": "Free",
+    "featured": false,
+    "sponsored": false,
+    "date_added": "2026-12-10",
+    "created_at": "2026-12-10T08:47:41.100000"
   },
   {
     "slug": "namecheckup",
