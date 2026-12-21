@@ -1,5 +1,25 @@
 [
   {
+    "slug": "footprintiq",
+    "title": "FootprintIQ",
+    "url": "https://footprintiq.app",
+    "tooltip": "FootprintIQ checks public sources for traces of your username, email or phone number and helps you decide what to review first. https://footprintiq.app",
+    "categories": [
+      "EMAILINT",
+      "GENERAL OSINT",
+      "PEOPLE SEARCH",
+      "PHONEINT",
+      "PRIVACY TOOLS"
+    ],
+    "type": "Platform-SaaS",
+    "pricing": "Freemium",
+    "featured": true,
+    "sponsored": true,
+    "date_added": "2026-12-16",
+    "created_at": "2026-12-16T18:07:18.441000",
+    "featured_bumped_at": "2026-12-21T07:41:05.544717"
+  },
+  {
     "slug": "funstat-telegram-bot",
     "title": "Funstat Telegram Bot",
     "url": "https://funstat.in/?start=0108E154BB5274617466",
