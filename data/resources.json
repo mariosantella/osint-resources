@@ -20,6 +20,20 @@
     "featured_bumped_at": "2026-12-21T07:41:05.544717"
   },
   {
+    "slug": "nanexplorer",
+    "title": "Nanexplorer",
+    "url": "https://nanexplorer.com",
+    "tooltip": "Block explorer for Nano (XNO): look up an account's balance, history and representative, or follow a single block. https://nanexplorer.com",
+    "categories": [
+      "CRYPTOCURRENCIES"
+    ],
+    "type": "Tool",
+    "pricing": "Free",
+    "featured": false,
+    "sponsored": false,
+    "date_added": "2026-12-24"
+  },
+  {
     "slug": "funstat-telegram-bot",
     "title": "Funstat Telegram Bot",
     "url": "https://funstat.in/?start=0108E154BB5274617466",
